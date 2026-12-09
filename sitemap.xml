@@ -1,4 +1,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
+    <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/gmr</loc>
+    <lastmod>2026-12-09T08:20:22.746Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/reward-engineering</loc>
+    <lastmod>2026-12-09T07:39:39.331Z</lastmod>
+  </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/%EC%8B%A4%EC%8A%B5_droid-slam_deep-visual-slam-for-monocular,-stereo,-and-rgb-d-cameras</loc>
     <lastmod>2026-11-13T11:06:29.000Z</lastmod>
   </url><url>
@@ -25,6 +31,9 @@
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/%EC%A0%95%EB%A6%AC_perceptive-humanoid-parkour_chaining-dynamic-human-skills-via-motion-matching</loc>
     <lastmod>2026-11-09T12:01:01.000Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/%EC%A0%95%EB%A6%AC_sonic_supersizing-motion-tracking-for-natural-humanoid-whole-body-control</loc>
+    <lastmod>2026-12-09T08:46:39.868Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/3blue1brown_%EB%94%A5%EB%9F%AC%EB%8B%9D---1.-%EC%8B%A0%EA%B2%BD%EB%A7%9D%EC%9D%B4%EB%9E%80</loc>
     <lastmod>2026-09-18T08:11:58.000Z</lastmod>
@@ -374,6 +383,9 @@
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/pooling</loc>
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
   </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/porting</loc>
+    <lastmod>2026-12-02T02:43:10.727Z</lastmod>
+  </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/posteriori</loc>
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
   </url><url>
@@ -432,7 +444,7 @@
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/rtab-map</loc>
-    <lastmod>2026-11-09T12:01:01.000Z</lastmod>
+    <lastmod>2026-12-01T12:02:38.000Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/replay-memory</loc>
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
@@ -442,6 +454,9 @@
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/residual-learning</loc>
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/retargeting</loc>
+    <lastmod>2026-12-02T02:47:12.054Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/reward-shaping</loc>
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
@@ -594,86 +609,89 @@
     <lastmod>2026-09-14T09:05:42.000Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/02_%EB%85%BC%EB%AC%B8/</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/06_%EC%9D%B8%ED%84%B4%EC%8B%AD/</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/Practice</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/DeepLearning</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/SLAM</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/3D</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/Reconstruction</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/Paper</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Humanoid</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Robotics</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/Lecture</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
-  </url><url>
-    <loc>https://jcy9066.github.io/jeongs-note/tags/LLM</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/Retargeting</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/ReinforcementLearning</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/Practice</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/DeepLearning</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/SLAM</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/3D</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/Reconstruction</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/Paper</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/Lecture</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
+  </url><url>
+    <loc>https://jcy9066.github.io/jeongs-note/tags/LLM</loc>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Algorithm</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/ROS</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Statistics</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/ImitationLearning</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Equation</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Coding</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/MachineLearning</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Perception</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Git</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Go2</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/Crossview</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/2D</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/IsaacSim</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/LinearAlgebra</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url><url>
     <loc>https://jcy9066.github.io/jeongs-note/tags/</loc>
-    <lastmod>2026-12-01T11:24:34.957Z</lastmod>
+    <lastmod>2026-12-09T11:04:30.310Z</lastmod>
   </url></urlset>
